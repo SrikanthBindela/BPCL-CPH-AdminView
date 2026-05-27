@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "cph-admin-view",
+    "libraryId": "73e41740-69e2-468f-870d-6dbc407b8205",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "CPH_AdminView",
+    "solutionShortDescription": "CPH_AdminView description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

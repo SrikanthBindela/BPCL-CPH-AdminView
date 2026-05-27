@@ -1,0 +1,38 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+    "solution": {
+        "name": "cph-admin-view-client-side-solution",
+        "id": "73e41740-69e2-468f-870d-6dbc407b8205",
+        "version": "2.0.0.0",
+        "includeClientSideAssets": true,
+        "skipFeatureDeployment": true,
+        "isDomainIsolated": false,
+        "developer": {
+            "name": "",
+            "websiteUrl": "",
+            "privacyUrl": "",
+            "termsOfUseUrl": "",
+            "mpnId": "Undefined-1.21.1"
+        },
+        "metadata": {
+            "shortDescription": {
+                "default": "CPH_AdminView description"
+            },
+            "longDescription": {
+                "default": "CPH_AdminView description"
+            },
+            "screenshotPaths": [],
+            "videoUrl": "",
+            "categories": []
+        },
+        "features": [{
+            "title": "cph-admin-view Feature",
+            "description": "The feature that activates elements of the cph-admin-view solution.",
+            "id": "6c2ef11a-6740-4fb2-be85-b8271218576b",
+            "version": "1.0.0.0"
+        }]
+    },
+    "paths": {
+        "zippedPackage": "solution/bpcl-cph-admin-view.sppkg"
+    }
+}

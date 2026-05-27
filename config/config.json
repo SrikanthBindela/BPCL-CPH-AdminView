@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "cph-admin-view-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/cphAdminView/CphAdminViewWebPart.js",
+          "manifest": "./src/webparts/cphAdminView/CphAdminViewWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CphAdminViewWebPartStrings": "lib/webparts/cphAdminView/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

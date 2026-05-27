@@ -1,0 +1,553 @@
+// @import "~@fluentui/react/dist/sass/References.scss";
+:global(#workbenchPageContent),
+:global(.CanvasZone),
+:global(.ControlZone),
+:global(.CanvasSection),
+:global(.Canvas),
+:global(.CanvasZoneSectionContainer) {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    background: #f4f8fb !important;
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:global(body) {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:global {
+    --bs-font-sans-serif: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+// [class*="CanvasZoneSectionContainer"] {
+//     width: 100% !important;
+//     max-width: 100vw !important;
+//     padding-left: 0 !important;
+//     padding-right: 0 !important;
+// }
+// [class*="ControlZone"] {
+//     width: 100% !important;
+//     max-width: 99vw !important;
+//     color: #00579c;
+// }
+.cphTeamCm {
+    overflow: hidden;
+    padding: 1em;
+    color: "[theme:bodyText, default: #323130]";
+    color: var(--bodyText);
+    &.teams {
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+}
+
+// .cphTeamCm {
+//     padding: 16px;
+//     background: #f1f1f2 !important;
+// }
+.heading {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.grid {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.grid th {
+    background: #f4f6f8;
+    padding: 8px;
+    text-align: left;
+}
+
+.grid td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.role {
+    color: #0078d4;
+    font-weight: 600;
+}
+
+
+/* ================= FILTER BAR ================= */
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.filters select {
+    padding: 6px 10px;
+    border: 1px solid #c8c8c8;
+    border-radius: 4px;
+    min-width: 180px;
+    font-size: 14px;
+}
+
+
+/* ================= EDIT ICON ================= */
+
+// .edit {
+//     cursor: pointer;
+//     font-size: 16px;
+//     color: #0078d4;
+// }
+// .edit:hover {
+//     color: #005a9e;
+// }
+
+/* ================= MODAL ================= */
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #ffffff;
+    width: 420px;
+    padding: 16px 20px;
+    border-radius: 6px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+
+.modal h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.modal label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.modal input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+
+/* ================= MODAL ACTIONS ================= */
+
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+    gap: 10px;
+}
+
+.modalActions button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.modalActions button:first-child {
+    background-color: #0078d4;
+    color: #ffffff;
+}
+
+.modalActions button:last-child {
+    background-color: #e1e1e1;
+    color: #333333;
+}
+
+.modalActions button:hover {
+    opacity: 0.9;
+}
+
+.editButton {
+    padding: 6px 14px;
+    font-size: 14px;
+    background-color: #0078d4;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.editButton:hover {
+    background-color: #005a9e;
+}
+
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal {
+    background: #fff;
+    width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.section {
+    border-top: 1px solid #e1e1e1;
+    padding-top: 14px;
+    margin-top: 14px;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+// .primaryBtn {
+//     background: #0078d4;
+//     color: white;
+//     padding: 8px 18px;
+//     border: none;
+//     border-radius: 4px;
+// }
+.secondaryBtn {
+    background: #f3f2f1;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 4px;
+}
+
+.errorText {
+    color: #d13438;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+
+/* ===============================
+   ROOT CONTAINER
+================================ */
+
+.defineUserRole {
+    overflow: hidden;
+    padding: clamp(0.75rem, 2vw, 1.5rem);
+    background: #f4f8fb;
+    color: var(--bodyText);
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    &.teams {
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+}
+
+
+/* ===============================
+   COMMON CARD
+================================ */
+
+.cardCommon {
+    // background: linear-gradient(145deg, #ffffff, #f0f3f8);
+    box-shadow: 0px 11px 14px 0px #00347a14;
+    border-radius: 16px !important;
+    // border: none !important;
+}
+
+.tableCardHeader {
+    border-top-left-radius: 16px !important;
+    border-top-right-radius: 16px !important;
+    background: #f8f9fd !important;
+    border-bottom: none !important;
+}
+
+.cardFooter {
+    border-bottom-left-radius: 16px !important;
+    border-bottom-right-radius: 16px !important;
+    background: #f8f9fd !important;
+    border-top: none !important;
+}
+
+.noFocus:focus {
+    border-color: #ced4da !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+
+/* styles.module.css */
+
+.noFocus::placeholder {
+    color: #6e7174;
+    /* your desired color */
+    opacity: 1;
+}
+
+
+/* ===============================
+   TYPOGRAPHY
+================================ */
+
+.pageTitle {
+    color: #000;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.floatingLabelStyle,
+.switchLabelStyle {
+    font-size: 0.875rem;
+    color: #6e7174;
+    font-weight: 400;
+    margin-bottom: 0.25rem;
+}
+
+.required {
+    color: red !important;
+}
+
+.note {
+    font-weight: normal;
+    font-size: 12px;
+    color: #847d7d;
+    margin-left: 8px;
+}
+
+.inputBox {
+    height: 50px;
+}
+
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.saveBtn {
+    background: #013396 !important;
+    border: 1px solid #013396 !important;
+}
+
+.cancelBtn {
+    border: 1px solid #013396 !important;
+    background: #fff !important;
+    color: #013396 !important;
+}
+
+.primaryBtn {
+    min-width: fit-content;
+    height: 40px;
+    background: #013396 !important;
+    border: 1px solid #013396 !important;
+    --bs-btn-padding-x: 1.6rem !important;
+}
+
+.primaryOutlineBtn {
+    border: 1px solid #013396 !important;
+    background: #fff !important;
+    color: #013396 !important;
+    min-width: fit-content;
+    height: 40px;
+    --bs-btn-padding-x: 1.6rem !important;
+}
+
+:global(.form-check-input) {
+    width: 1.1em !important;
+    height: 1.1em !important;
+}
+
+:global(.form-check-input:checked) {
+    background-color: #1e40af !important;
+    border-color: #1e40af !important;
+}
+
+
+/* ===============================
+   MOBILE (≤ 576px)
+================================ */
+
+@media (max-width: 576px) {
+    .pageTitle {
+        text-align: center;
+        font-size: 18px;
+    }
+    .cardCommon {
+        border-radius: 12px !important;
+    }
+    .primaryBtn,
+    .primaryOutlineBtn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    .floatingFileWrapper label {
+        font-size: 0.75rem;
+    }
+}
+
+
+/* ===============================
+   TABLET (577px – 768px)
+================================ */
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .pageTitle {
+        font-size: 20px;
+    }
+}
+
+
+/* ===============================
+   LAPTOP (769px – 1200px)
+================================ */
+
+@media (min-width: 769px) and (max-width: 1200px) {
+    .createNews {
+        padding: 1.5rem;
+    }
+}
+
+
+/* ===============================
+   LARGE SCREENS (≥ 1200px)
+================================ */
+
+@media (min-width: 1200px) {
+    .createNews {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+}
+
+
+/* TABLE */
+
+.editIcon,
+.addUserIcon {
+    cursor: pointer;
+    color: #007fc4 !important;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-bottom: 0px;
+    th,
+    td {
+        font-weight: 400;
+        font-size: 14px;
+        color: #505050;
+        padding: 15px 8px !important;
+        align-content: center;
+    }
+    th {
+        //  color: #0072b0 !important;
+        font-weight: 600;
+        font-size: 15px;
+    }
+    thead tr {
+        border-bottom: 2px solid #c2c2c2;
+    }
+    tbody tr {
+        border-bottom: 1px solid #c2c2c2;
+    }
+}
+
+.documentLink {
+    text-decoration: none;
+    color: #0072b0;
+    font-weight: 600;
+    display: inline-block;
+    max-width: 187px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.tableFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.entriesInfo {
+    font-size: 12px;
+    color: #4b5563;
+}
+
+.customPagination {
+     :global {
+        .page-item.active .page-link {
+            background-color: #e6f0f8 !important;
+            border-color: #dee2e6 !important;
+            color: #000 !important;
+        }
+        .page-link {
+            color: #000 !important;
+            background-color: #fff !important;
+        }
+        .page-link:hover {
+            color: #000 !important;
+            background-color: #e6f0f8 !important;
+        }
+        .page-link:focus {
+            box-shadow: none !important;
+        }
+        .page-item.disabled .page-link {
+            color: #0072b0 !important;
+        }
+    }
+}
+
+.title {
+    margin: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    color: #0072b0;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 6%;
+}
+
+:global {
+    .ms-BasePicker-text {
+        border: 1px solid #dee2e6 !important;
+        min-height: 50px;
+        border-radius: 5px !important;
+        background-color: #fff;
+        padding: 5px;
+    }
+}
+
+
+/* styles.module.css or your global CSS */
+
+:global(td i.bi) {
+    //   font-size: 16px !important; /* same size for all icons */
+    vertical-align: middle !important;
+    /* center vertically in the table cell */
+    line-height: 1 !important;
+    /* remove extra spacing */
+}
